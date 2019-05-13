@@ -7,20 +7,27 @@ It's a simple Java Swing GUI application that allows user to enter student's dat
 This application prevents user from accidently enters any other characters other than whole integer number for score.
 
 ## Technology
-- Java JDK 1.8.0_111
+- Java JDK 1.8.0_111 & **sqlite-jdbc-3.27.2.1** driver
 - Swing GUI
 - IDE: NetBeans 8.2
 - Database: SQLite (DB Browser SQLite)
+- sqlScript is included
+- Image cloud: https://cloudinary.com/
 
 ## Note:
 
 This Swing application is **able to perform its basic functionality in a happy path**. It's still in progress as it needs more work to handle the negative path and it needs enhancement to make it more friendly to users.
 
 ## Pre-view
-
-![Student Data Management System](https://ibb.co/Rc7sKPB)
-![Student Data Management System](https://ibb.co/4g2k6xM)
-![Student Data Management System](https://ibb.co/JtCVJtg)
-![Student Data Management System](https://ibb.co/Syp514f)
-![Student Data Management System](https://ibb.co/F8gxTXW)
-![Student Data Management System](https://ibb.co/nMzLdnH)
+- ### Start the application - Enter student's data
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/1_wp02ya.png)
+- ### Click on Result button to calculate Total Score, Average, and Ranking
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/2_rm2noi.png)
+- ### Click on Transcript button to generate a Transcript display to the right panel
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/3_gdppji.png)
+- ### Click on Print button to print a copy of the table of student records
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/4_wnf6h2.png)
+- ### Click on Delete button to delete a record in the table. Window will prompt user to confirm user's choice
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/5_ofvplc.png)
+- ### Click on Exit button once done using the application
+![Student Data MS](https://res.cloudinary.com/dnw6i7lsh/image/upload/v1557712955/Student%20Data%20MS/6_mwqteq.png)
